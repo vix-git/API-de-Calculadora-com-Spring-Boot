@@ -12,6 +12,10 @@ mvn spring-boot:run
 
 A aplicação fica disponível em `http://localhost:8080`. Para compilar e gerar o pacote, execute `mvn package`.
 
+## Swagger
+
+Com a aplicação em execução, acesse [Swagger UI](http://localhost:8080/swagger-ui.html) para consultar e testar os endpoints. Selecione uma operação, clique em **Try it out**, informe os parâmetros e clique em **Execute**. A especificação OpenAPI em JSON está disponível em `http://localhost:8080/v3/api-docs`.
+
 ## Endpoints
 
 Exemplos de requisições GET (podem ser abertos no navegador):
